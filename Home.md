@@ -12,7 +12,8 @@ The data acquisition, data storage and query/display of data is separated to pro
 
 [EDSIS Early Demo Video](https://www.youtube.com/watch?v=raKYF01EFjA)
 
-## Latest Elite Dangerous Journal Manual PDF - v28 (May 2020)
+## Latest Elite Dangerous Journal Manual PDF - v32 (Jul 2021)
+[Journal_Manual-v32.pdf](http://hosting.zaonce.net/community/journal/v32/Journal_Manual-v32.pdf) (Jul 2021)  
 [Journal_Manual_v28.pdf](http://hosting.zaonce.net/community/journal/v28/Journal_Manual_v28.pdf) (May 2020)  
 [Journal-Manual_v27.pdf](http://hosting.zaonce.net/community/journal/v27/Journal-Manual_v27.pdf) (Apr 2020)  
 [Journal-Manual-v26.pdf](http://hosting.zaonce.net/community/journal/v26/Journal-Manual-v26.pdf) (Sep 2019)  
